@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-datetimeoffset-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-datetimeoffset**.
 
 ## Read the README first
 
@@ -15,7 +15,7 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-datetimeoffset-sample`
+- GitHub: `gordon-hung/sample-datetimeoffset`
 
 ## Conventions
 

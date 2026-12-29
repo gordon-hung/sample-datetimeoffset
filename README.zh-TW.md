@@ -1,4 +1,4 @@
-# ghlearning-datetimeoffset-sample
+# sample-datetimeoffset
 
 [English](README.md) | **繁體中文**
 
