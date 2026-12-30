@@ -1,5 +1,7 @@
 # sample-datetimeoffset
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-datetimeoffset)
+
 **English** | [繁體中文](README.zh-TW.md)
 
 ## ▶ Run the sample
