@@ -25,10 +25,22 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Running the sample
 
-There is no project or solution file. `src/Program.cs` is a single-file program run with the .NET 11 SDK:
+`src/Program.cs` is a single-file program run with the .NET 11 SDK. `src/SampleDateTimeOffset.csproj` only exists so that the tests can build it; keep the file runnable on its own:
 
 ```bash
 dotnet run src/Program.cs
 ```
 
-Each `Compare(...)` call prints the actual `CompareTo` result next to the expected one; keep the expected values correct when you change the sample times. Keep the explanations in `README.md` and `README.zh-TW.md` in step with the code.
+Each `Compare(...)` call prints the actual `CompareTo` result next to the expected one; keep the expected values correct when you change the sample times, and update `tests/SampleDateTimeOffset.Tests` to match. Keep the explanations in `README.md` and `README.zh-TW.md` in step with the code.
+
+## Build and test
+
+```bash
+dotnet restore
+dotnet build
+dotnet test
+```
+
+The solution is `SampleDateTimeOffset.slnx`. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
+
+CI runs on GitHub Actions: `.github/workflows/codecov.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.

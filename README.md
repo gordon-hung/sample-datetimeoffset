@@ -1,6 +1,6 @@
 # sample-datetimeoffset
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-datetimeoffset)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-datetimeoffset) [![codecov](https://codecov.io/github/gordon-hung/sample-datetimeoffset/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-datetimeoffset)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -252,6 +252,16 @@ This is the most common and hardest-to-trace source of time bugs.
 * Clock synchronisation in distributed systems
 * Designing token and session lifetimes
 * Time models in event sourcing
+
+---
+
+## Running the tests
+
+```bash
+dotnet test
+```
+
+The tests in `tests/SampleDateTimeOffset.Tests` run the program and check every comparison.
 
 ---
 

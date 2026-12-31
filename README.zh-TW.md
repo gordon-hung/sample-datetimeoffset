@@ -1,6 +1,6 @@
 # sample-datetimeoffset
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-datetimeoffset)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-datetimeoffset) [![codecov](https://codecov.io/github/gordon-hung/sample-datetimeoffset/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-datetimeoffset)
 
 [English](README.md) | **繁體中文**
 
@@ -253,6 +253,16 @@ expiry.ToLocalTime()
 * 分散式系統時間同步
 * Token 與 Session 時效設計
 * Event Sourcing 時間模型
+
+---
+
+## 執行測試
+
+```bash
+dotnet test
+```
+
+`tests/SampleDateTimeOffset.Tests` 的測試會執行程式並檢查每個比較結果。
 
 ---
 

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SampleDateTimeOffset.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SampleDateTimeOffset.Tests/SampleDateTimeOffset.Tests.csproj" />
+  </Folder>
+</Solution>
