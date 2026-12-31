@@ -43,4 +43,4 @@ dotnet test
 
 The solution is `SampleDateTimeOffset.slnx`. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
 
-CI runs on GitHub Actions: `.github/workflows/codecov.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
+CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/sonarcloud.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
