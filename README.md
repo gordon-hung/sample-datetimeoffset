@@ -1,6 +1,6 @@
 # sample-datetimeoffset
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-datetimeoffset) [![codecov](https://codecov.io/github/gordon-hung/sample-datetimeoffset/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-datetimeoffset) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-datetimeoffset&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-datetimeoffset)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-datetimeoffset) [![codecov](https://codecov.io/github/gordon-hung/sample-datetimeoffset/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-datetimeoffset) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-datetimeoffset&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-datetimeoffset) [![OSV-Scanner](https://github.com/gordon-hung/sample-datetimeoffset/actions/workflows/osv-scanner.yml/badge.svg)](https://github.com/gordon-hung/sample-datetimeoffset/actions/workflows/osv-scanner.yml)
 
 **English** | [繁體中文](README.zh-TW.md)
 
